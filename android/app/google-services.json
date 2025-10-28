@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "908681668039",
+    "project_id": "low-code-f0256",
+    "storage_bucket": "low-code-f0256.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:908681668039:android:b0d14f055083330e0b65e2",
+        "android_client_info": {
+          "package_name": "com.example.low_code_hotel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTSigxdu1o4A7OKImsi4b1-G4_lOgNi3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
